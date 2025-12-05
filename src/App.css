@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body[data-theme="light"] .appcontainer {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+body[data-theme="light"] .auth-container {
+  background-color: #212529;
+}
+
+body[data-theme="light"] .auth-left h1 {
+  color: white;
+}
+
+body[data-theme="light"] .auth-left h4 {
+  color: rgba(255, 255, 255, 0.801);
+}
+
+body[data-theme="light"] .auth-left .switch-text {
+  color: white;
+}
+
+body[data-theme="light"] .appcontainer {
+  background-color: #343a40;
+  color: #f8f9fa;
+  box-shadow: 2px 4px 10px 10px #343a401a;
+}
+
+body[data-theme="dark"] {
+  background-color: #343a40;
+  color: #f8f9fa;
+}
+
+body[data-theme="dark"] .appcontainer {
+  background-color: #f8f9fa;
+  color: #343a40;
+  box-shadow: 2px 4px 10px 10px #f8f9fa1f;
+}
+
+.appcontainer {
+  width: 90vw !important;
+  margin: auto;
+}
+/* Navigation Bar */
+
+.navigationbar {
+  height: 3vw !important;
+}
+
+.navbar-brand {
+  font-size: 30px !important;
+}
+
+.navigationbar_btns {
+  width: 100px !important;
+  font-size: 22px !important;
+  background: linear-gradient(to right, #f7b733, #fc4a1a) !important;
+  border: 1px solid black !important;
+  color: black !important;
+}
+
+.navbar-light {
+  background-color: #ffffff !important;
+}
+
+.navbar-dark {
+  background-color: #343a40 !important;
+}
+
+/* Home Page */
+
+.home-landing {
+  height: 100vh;
+  background-image: url("./assets/home_page.jpg");
+  background-size: cover;
+}
+
+.home-landing h1 {
+  font-size: 93px;
+}
+
+.home-landing h1 span {
+  color: rgb(248, 134, 4);
+}
+
+.lead {
+  font-size: 47px;
+  font-weight: 400 !important;
+}
+
+.home-landing button {
+  width: 214px;
+  font-size: 25px;
+  background: linear-gradient(to right, #f7b733, #fc4a1a);
+}
+
+.hometext {
+  padding-top: 20vh;
+  padding-left: 10vw;
+}
+
+/* Card Styles */
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s ease-in-out;
+}
+
+button {
+  transition: 0.3s ease-in-out;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Menu */
+
+.itemscart {
+  transition: 0.3s ease-in-out;
+}
+
+.itemscart :hover {
+  transform: scale(1.03);
+}
+
+/* Cart page */
+
+.cartitems {
+  background-color: white;
+  display: flex !important;
+  padding: 5px;
+  color: black;
+  align-items: center;
+  text-align: start;
+  height: 237px;
+}
+
+.cartitems img {
+  width: 300px;
+  height: 226px;
+  margin-right: 3rem;
+}
+
+.cartitems h5 {
+  font-size: 47px;
+  margin-bottom: 0.75rem;
+}
+
+.cartitems p {
+  font-size: 30px;
+  margin-bottom: 1rem;
+}
+
+.cartitems button {
+  width: 194px;
+  height: 50px;
+  font-size: 23px;
+}
+
+.gotoMenu {
+  width: 250px;
+  margin: 30px 10px 10px 39vw;
+}
+
+.navigationbtn {
+  width: 250px;
+  height: 50px;
+}
+
+.navigationbtn h4 {
+  font-size: 23px;
+  margin-bottom: 0px !important;
+}
+
+.modal-content {
+  width: 20vw;
+  height: 40vh;
+  color: #212529 !important;
+}
+
+/* Order page */
+
+.ordercart {
+  background: linear-gradient(to right, #f7b733, #fc4a1a) !important;
+  width: 438px !important;
+}
+
+/* AdminPanel Page */
+
+.additemsdiv {
+  margin: auto;
+  width: 50%;
+}
+
+.additemsdiv h3 {
+  text-decoration: underline;
+}
+
+.additemsdiv input {
+  height: 50px;
+  font-size: larger;
+}
+
+.additemsdiv button {
+  height: 50px;
+  font-size: 23px;
+  margin: 1rem auto;
+}
+
+.adminsidebar {
+  font-size: 23px !important;
+}

@@ -1,0 +1,67 @@
+.auth-container {
+  display: flex;
+  width: 70%;
+  margin: 5rem auto;
+  height: 90vh;
+  font-family: "Segoe UI", sans-serif;
+  background-color: white;
+}
+
+.auth-left,
+.auth-right {
+  flex: 1;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.auth-left {
+  align-self: center;
+}
+
+.auth-left h1 {
+  color: #000;
+  font-weight: bold;
+  margin-bottom: 70px;
+  font-size: 54px;
+}
+
+.auth-left h4 {
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 40px;
+}
+
+.auth-left form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 23px;
+}
+
+.auth-left form button {
+  width: 130px;
+  margin-top: 25px;
+  background: linear-gradient(to right, #f7b733, #fc4a1a);
+  border: none;
+  padding: 12px;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 21px;
+}
+
+.auth-left .switch-text {
+  margin-top: 15px;
+  font-size: 24px;
+  color: black;
+}
+
+.auth-right {
+  background-image: url("../assets/loginImg.jpg");
+  background-size: cover;
+}
