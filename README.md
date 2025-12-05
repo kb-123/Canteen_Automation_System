@@ -1,8 +1,40 @@
-# React + Vite
+# Smart Canteen Automation System – Frontend (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and interactive React-based frontend for the Smart Canteen Automation System with a clean UI, animations, theme support, and complete customer + admin workflows.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+
+### Customer
+- View vegetarian food menu items  
+- Add / remove items from cart  
+- Automatic total price calculation  
+- Place orders  
+- Customer Login & Signup  
+
+### Admin
+- Secure Admin Login  
+- Sidebar navigation  
+- Add, Edit, Delete menu items (via modals)  
+- Duplicate item detection  
+- Search bar for filtering items  
+- View all orders  
+
+### UI Enhancements
+- Responsive design using Bootstrap  
+- Light & Dark theme support  
+- Smooth animations using Framer Motion  
+
+---
+
+## 🛠 Tech Stack
+
+- **React JS**  
+- **Bootstrap / CSS**  
+- **Framer Motion**  
+- **Axios / Fetch**  
+- **React Hooks & Context API**  
+
+---
+
